@@ -302,7 +302,7 @@ for i, name in enumerate(AXES):
     anchor = "middle" if abs(x) < 1 else ("start" if x > 0 else "end")
     labels_svg.append(f'<text class="axis" x="{f(x)}" y="{f(y + (5 if abs(x) >= 1 else (-4 if y < 0 else 16)))}" text-anchor="{anchor}">{name}</text>')
 dots = "".join(f'<circle class="dot" r="5" cx="{f(pt(i, v)[0])}" cy="{f(pt(i, v)[1])}"/>' for i, v in enumerate(START))
-radar = f'''<svg class="cx-radar" viewBox="-300 -250 600 500" role="img" aria-labelledby="cxRadarT">
+radar = f'''<svg class="cx-radar" viewBox="-322 -250 644 500" role="img" aria-labelledby="cxRadarT">
   <title id="cxRadarT">Mapa sensorial de la muestra seleccionada, escala de 0 a 15</title>
   <defs>
     <radialGradient id="cxShapeFill" cx="0" cy="0" r="{RMAX}" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="var(--cx-accent)" stop-opacity=".12"/><stop offset="1" stop-color="var(--cx-accent)" stop-opacity=".42"/></radialGradient>
@@ -315,3 +315,19 @@ radar = f'''<svg class="cx-radar" viewBox="-300 -250 600 500" role="img" aria-la
 </svg>'''
 (HERE / "radar.svg").write_text(radar, encoding="utf-8")
 print("radar", len(radar), "bytes")
+
+# ---------------------------------------------------------------- English copies of the labelled artwork
+EN = [
+    ("Corte de una barrica con café verde adentro", "Cut-away of a barrel with green coffee inside"),
+    ("El grano verde reposa seco en el fondo de una barrica que antes añejó licor. Los aromas impregnados en la madera viajan por el aire y el grano los absorbe con el tiempo; nunca toca un líquido.",
+     "Green coffee rests dry at the bottom of a barrel that once aged spirits. The aromas left in the wood travel through the air and the beans absorb them over time; they never touch a liquid."),
+    ("Mapa sensorial de la muestra seleccionada, escala de 0 a 15", "Sensory map of the selected sample, 0 to 15 scale"),
+    (">Sabor residual<", ">Aftertaste<"), (">Fragancia<", ">Fragrance<"), (">Sabor<", ">Flavor<"),
+    (">Acidez<", ">Acidity<"), (">Dulzor<", ">Sweetness<"),
+]
+(HERE / "hero.en.svg").write_text(hero.replace(">RON<", ">RUM<"), encoding="utf-8")
+for name, text in (("dry-process", dry), ("radar", radar)):
+    for es, en in EN:
+        text = text.replace(es, en)
+    (HERE / f"{name}.en.svg").write_text(text, encoding="utf-8")
+print("english copies written")

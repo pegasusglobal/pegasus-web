@@ -105,7 +105,8 @@
     return [r * Math.cos(a), r * Math.sin(a)];
   };
   const pts = (vals) => vals.map((v, i) => point(i, v).map((n) => n.toFixed(1)).join(',')).join(' ');
-  const fmt = (v) => (Math.round(v * 2) / 2).toString().replace('.', ',');
+  const decimal = document.documentElement.lang === 'es' ? ',' : '.';
+  const fmt = (v) => (Math.round(v * 2) / 2).toString().replace('.', decimal);
   const ease = (t) => (t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
 
   let current = parse(buttons[0]);

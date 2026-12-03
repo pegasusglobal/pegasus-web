@@ -1,4 +1,4 @@
-<svg class="cx-radar" viewBox="-300 -250 600 500" role="img" aria-labelledby="cxRadarT">
+<svg class="cx-radar" viewBox="-322 -250 644 500" role="img" aria-labelledby="cxRadarT">
   <title id="cxRadarT">Mapa sensorial de la muestra seleccionada, escala de 0 a 15</title>
   <defs>
     <radialGradient id="cxShapeFill" cx="0" cy="0" r="170" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="var(--cx-accent)" stop-opacity=".12"/><stop offset="1" stop-color="var(--cx-accent)" stop-opacity=".42"/></radialGradient>
