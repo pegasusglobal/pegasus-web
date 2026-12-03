@@ -1,0 +1,11 @@
+<svg class="cx-radar" viewBox="-322 -250 644 500" role="img" aria-labelledby="cxRadarT">
+  <title id="cxRadarT">Mapa sensorial de la muestra seleccionada, escala de 0 a 15</title>
+  <defs>
+    <radialGradient id="cxShapeFill" cx="0" cy="0" r="170" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="var(--cx-accent)" stop-opacity=".12"/><stop offset="1" stop-color="var(--cx-accent)" stop-opacity=".42"/></radialGradient>
+  </defs>
+  <polygon class="ring" points="0,-56.7 49.1,-28.3 49.1,28.3 0,56.7 -49.1,28.3 -49.1,-28.3"/><polygon class="ring" points="0,-113.3 98.1,-56.7 98.1,56.7 0,113.3 -98.1,56.7 -98.1,-56.7"/><polygon class="ring" points="0,-170 147.2,-85 147.2,85 0,170 -147.2,85 -147.2,-85"/><line class="spoke" x1="0" y1="0" x2="0" y2="-170"/><line class="spoke" x1="0" y1="0" x2="147.2" y2="-85"/><line class="spoke" x1="0" y1="0" x2="147.2" y2="85"/><line class="spoke" x1="0" y1="0" x2="0" y2="170"/><line class="spoke" x1="0" y1="0" x2="-147.2" y2="85"/><line class="spoke" x1="0" y1="0" x2="-147.2" y2="-85"/><text class="tick" x="6" y="-52.7">5</text><text class="tick" x="6" y="-109.3">10</text><text class="tick" x="6" y="-166">15</text>
+  <g class="ghosts"></g>
+  <polygon class="shape" points="0,-136 117.8,-68 122.7,70.8 0,113.3 -54,31.2 -44.2,-25.5"/>
+  <g class="dots"><circle class="dot" r="5" cx="0" cy="-136"/><circle class="dot" r="5" cx="117.8" cy="-68"/><circle class="dot" r="5" cx="122.7" cy="70.8"/><circle class="dot" r="5" cx="0" cy="113.3"/><circle class="dot" r="5" cx="-54" cy="31.2"/><circle class="dot" r="5" cx="-44.2" cy="-25.5"/></g>
+  <text class="axis" x="0" y="-208" text-anchor="middle">Fragancia</text><text class="axis" x="176.7" y="-97" text-anchor="start">Aroma</text><text class="axis" x="176.7" y="107" text-anchor="start">Sabor</text><text class="axis" x="0" y="220" text-anchor="middle">Sabor residual</text><text class="axis" x="-176.7" y="107" text-anchor="end">Acidez</text><text class="axis" x="-176.7" y="-97" text-anchor="end">Dulzor</text>
+</svg>

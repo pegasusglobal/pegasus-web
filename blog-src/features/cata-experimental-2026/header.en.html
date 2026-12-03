@@ -1,0 +1,15 @@
+    <script>document.documentElement.classList.add("fx-js")</script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" />
+    <section class="cx-hero">
+      <div class="cx-hero-stage">
+        {{include blog-src/features/cata-experimental-2026/hero.en.svg}}
+      </div>
+      <div class="cx-hero-copy cx-glass">
+        <div class="breadcrumbs"><a href="/">Home</a> / <a href="/blog">Blog</a></div>
+        <span class="cx-stamp">Experimental lot · Nov 27, 2026</span>
+        <h1>{{title}}</h1>
+        <p class="cx-lead">{{description}}</p>
+        <p class="cx-meta"><span>{{date}}</span><span>{{minutes}} min read</span></p>
+      </div>
+      <button class="cx-motion" type="button" data-pause="Pause animation" data-play="Play animation" aria-pressed="false">Pause animation</button>
+    </section>

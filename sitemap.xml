@@ -14,14 +14,14 @@
   </url>
   <url>
     <loc>https://www.pegasusglobaltrade.co/blog</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.pegasusglobaltrade.co/blog" />
     <xhtml:link rel="alternate" hreflang="es" href="https://www.pegasusglobaltrade.co/es/blog" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pegasusglobaltrade.co/blog" />
   </url>
   <url>
     <loc>https://www.pegasusglobaltrade.co/es/blog</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.pegasusglobaltrade.co/blog" />
     <xhtml:link rel="alternate" hreflang="es" href="https://www.pegasusglobaltrade.co/es/blog" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pegasusglobaltrade.co/blog" />
@@ -53,5 +53,35 @@
     <image:image><image:loc>https://www.pegasusglobaltrade.co/assets/blog/feria-cafes-colombia-2026/selfie-pabellon-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://www.pegasusglobaltrade.co/assets/blog/feria-cafes-colombia-2026/stand-muestras-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://www.pegasusglobaltrade.co/assets/blog/feria-cafes-colombia-2026/gesha-norte-santander-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.pegasusglobaltrade.co/blog/experimental-coffee-cupping-whiskey-rum-mandarin</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pegasusglobaltrade.co/blog/experimental-coffee-cupping-whiskey-rum-mandarin" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.pegasusglobaltrade.co/es/blog/cata-cafes-experimentales-whiskey-ron-mandarina" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pegasusglobaltrade.co/blog/experimental-coffee-cupping-whiskey-rum-mandarin" />
+    <image:image><image:loc>https://www.pegasusglobaltrade.co/assets/blog/cata-experimental-2026/cata-gorra-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.pegasusglobaltrade.co/assets/blog/cata-experimental-2026/cata-taza-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.pegasusglobaltrade.co/assets/blog/cata-experimental-2026/muestras-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.pegasusglobaltrade.co/assets/blog/cata-experimental-2026/formato-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.pegasusglobaltrade.co/assets/blog/cata-experimental-2026/estacion-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.pegasusglobaltrade.co/assets/blog/cata-experimental-2026/vertido-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.pegasusglobaltrade.co/assets/blog/cata-experimental-2026/costra-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.pegasusglobaltrade.co/assets/blog/cata-experimental-2026/costra-par-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.pegasusglobaltrade.co/es/blog/cata-cafes-experimentales-whiskey-ron-mandarina</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.pegasusglobaltrade.co/es/blog/cata-cafes-experimentales-whiskey-ron-mandarina" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.pegasusglobaltrade.co/blog/experimental-coffee-cupping-whiskey-rum-mandarin" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.pegasusglobaltrade.co/blog/experimental-coffee-cupping-whiskey-rum-mandarin" />
+    <image:image><image:loc>https://www.pegasusglobaltrade.co/assets/blog/cata-experimental-2026/cata-gorra-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.pegasusglobaltrade.co/assets/blog/cata-experimental-2026/cata-taza-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.pegasusglobaltrade.co/assets/blog/cata-experimental-2026/muestras-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.pegasusglobaltrade.co/assets/blog/cata-experimental-2026/formato-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.pegasusglobaltrade.co/assets/blog/cata-experimental-2026/estacion-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.pegasusglobaltrade.co/assets/blog/cata-experimental-2026/vertido-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.pegasusglobaltrade.co/assets/blog/cata-experimental-2026/costra-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.pegasusglobaltrade.co/assets/blog/cata-experimental-2026/costra-par-1200.webp</image:loc></image:image>
   </url>
 </urlset>

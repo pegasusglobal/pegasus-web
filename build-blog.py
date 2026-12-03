@@ -371,7 +371,8 @@ def render_post(p):
          "dateModified": p.get("updated", p["date"]), "inLanguage": p["lang"],
          "articleSection": p["category"], "wordCount": word_count(p),
          **({"keywords": ", ".join(p["keywords"])} if p.get("keywords") else {}),
-         "author": {"@type": "Person", "name": p["author"], "worksFor": publisher()}, "publisher": publisher(),
+         "author": publisher() if p["author"] == "Pegasus Global Trade" else {"@type": "Person", "name": p["author"], "worksFor": publisher()},
+         "publisher": publisher(),
          "mainEntityOfPage": {"@type": "WebPage", "@id": f"{SITE}{p['url']}"}},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": t["home_crumb"], "item": f"{SITE}{t['home']}"},
