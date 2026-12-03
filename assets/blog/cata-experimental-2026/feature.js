@@ -70,7 +70,7 @@
 
   /* ---- Floating WhatsApp: hidden over the hero and the closing card ---- */
   const float = document.querySelector('.wa-float');
-  const guards = [hero, document.querySelector('.cx-explorer'), document.querySelector('.cx-cta')].filter(Boolean);
+  const guards = [hero, document.querySelector('.cx-explorer'), document.querySelector('.cx-inline-cta'), document.querySelector('.cx-cta')].filter(Boolean);
   if (float && guards.length) {
     const seen = new Set();
     const g = io((entries) => {
